@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Wangian Inspired — Premium Perfume Catalog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="#top">Wa<span>ngian</span></a>
+    <div class="header-search">
+      <span class="search-icon">⌕</span>
+      <input type="text" id="searchInput" placeholder="Search perfume or brand..."/>
+    </div>
+    <div class="header-stats">
+      <strong>700+</strong> Inspired<br>
+      <strong>70+</strong> Brands
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <p class="hero-label">Senarai Wangian Inspired</p>
+  <h1>Premium <em>Inspired</em><br>Perfume Catalog</h1>
+  <p>700+ fragrance inspirations dari jenama dunia. Klik butang hijau untuk order terus melalui WhatsApp.</p>
+  <div class="legend-row">
+    <div class="legend-item"><span class="dot dot-bs"></span> Best Seller</div>
+    <div class="legend-item"><span class="dot dot-re"></span> Restock</div>
+    <div class="legend-item"><span class="dot dot-oos"></span> Out of Stock</div>
+    <div class="legend-item"><span class="dot dot-new"></span> New</div>
+  </div>
+</section>
+
+<nav class="brand-nav" id="brandNav">
+  <div class="brand-nav-inner" id="brandNavInner"></div>
+</nav>
+
+<main id="mainContent">
+  <div class="filter-bar">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="W">Women</button>
+    <button class="filter-btn" data-filter="M">Men</button>
+    <button class="filter-btn" data-filter="U">Unisex</button>
+    <button class="filter-btn" data-filter="new">New</button>
+    <button class="filter-btn" data-filter="bs">Best Seller</button>
+  </div>
+  <div id="catalogContainer"></div>
+  <div class="no-results" id="noResults">
+    <p style="font-size:1.5rem;margin-bottom:0.5rem;">🔍</p>
+    <p>No perfumes found. Try a different search.</p>
+  </div>
+</main>
+
+<a href="#top" id="btt">↑</a>
+
+<footer>
+  <p>© 2024 <strong>Wangian Inspired</strong> — Order via WhatsApp <strong>+60179814597</strong></p>
+  <p style="margin-top:0.4rem;font-size:0.72rem;">Semua wangian adalah inspired / dupe. Bukan produk original.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
